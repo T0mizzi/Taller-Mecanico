@@ -41,13 +41,20 @@ Además, el sistema cuenta con un **módulo de gestión de usuarios**, que permi
 
 <img width="1018" height="565" alt="image" src="https://github.com/user-attachments/assets/bc114a7b-5964-4fd5-b6b7-c9ca0e45244f" />
 
-**Entidades principales:**
-Cliente (IDCliente, Nombre, Apellido, Teléfono, Email, Dirección)
-Vehículo (IDVehiculo, IDCliente, Marca, Modelo, Patente, Año, Combustible)
-Servicio (IDServicio, Descripción, Costo, DuraciónEstimada)
-Mecánico (IDMecanico, Nombre, Especialidad, Teléfono, Email)
-Repuesto (IDRepuesto, Descripción, Precio, Stock)
-OrdenTrabajo (IDOrden, IDVehiculo, IDMecanico, FechaIngreso, FechaEgreso, Estado, Total)
-DetalleOrden (IDDetalle, IDOrden, IDServicio, IDRepuesto, Cantidad, Subtotal)
+### 📊 Entidades Principales
+
+A continuación se detallan las principales entidades que conforman el sistema y sus respectivos campos:
+
+| Entidad        | Atributos                                                                 |
+|----------------|---------------------------------------------------------------------------|
+| **Cliente**     | IDCliente, Nombre, Apellido, Teléfono, Email, Dirección                   |
+| **Vehículo**    | IDVehiculo, IDCliente, Marca, Modelo, Patente, Año, Combustible           |
+| **Servicio**    | IDServicio, Descripción, Costo, DuraciónEstimada                          |
+| **Mecánico**    | IDMecanico, Nombre, Especialidad, Teléfono, Email                         |
+| **Repuesto**    | IDRepuesto, Descripción, Precio, Stock                                    |
+| **OrdenTrabajo**| IDOrden, IDVehiculo, IDMecanico, FechaIngreso, FechaEgreso, Estado, Total |
+| **DetalleOrden**| IDDetalle, IDOrden, IDServicio, IDRepuesto, Cantidad, Subtotal            |
+
+
 
 
